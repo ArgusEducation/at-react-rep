@@ -2,7 +2,7 @@ import type { Meta } from '@storybook/react';
 import { ModalWindow } from './ModalWindow';
 
 const meta: Meta<typeof ModalWindow> = {
-  title: 'Example/ModalWindow',
+  title: 'Panda/ModalWindow',
   component: ModalWindow,
   tags: ['autodocs'],
 };

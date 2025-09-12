@@ -4,7 +4,7 @@ import { Header } from './Header';
 import React from 'react';
 
 const meta: Meta<typeof Layout> = {
-  title: 'Example/Layout',
+  title: 'Panda/Layout',
   component: Layout,
 };
 

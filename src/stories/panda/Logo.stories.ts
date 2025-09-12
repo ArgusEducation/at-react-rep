@@ -2,7 +2,7 @@ import type { Meta } from '@storybook/react';
 import { Logo } from './Logo';
 
 const meta: Meta<typeof Logo> = {
-  title: 'Example/Logo',
+  title: 'Panda/Logo',
   component: Logo,
   tags: ['autodocs'],
 };

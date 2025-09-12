@@ -4,9 +4,15 @@ import { Logo } from './Logo';
 
 interface HeaderProps {
   logo: string;
+  children?: React.ReactNode;
 }
 
 export function Header(props: HeaderProps) {
-  const { logo } = props;
-  return <div className={s.header}>{<Logo text={logo} />}</div>;
+  const { logo, children } = props;
+  return (
+    <div className={s.header}>
+      {<Logo text={logo} />}
+      <div>{children}</div>
+    </div>
+  );
 }

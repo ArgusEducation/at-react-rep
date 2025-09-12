@@ -2,7 +2,7 @@ import { Meta } from '@storybook/react';
 import { Header } from './Header';
 
 const meta: Meta<typeof Header> = {
-  title: 'Example/MyHeader',
+  title: 'Panda/MyHeader',
   component: Header,
 };
 

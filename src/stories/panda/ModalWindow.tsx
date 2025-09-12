@@ -6,11 +6,12 @@ import { Button } from '../Button';
 interface ModalWindowProps {
   visible?: boolean;
   children?: React.ReactNode;
+  text?: string;
   onClose?: () => void;
 }
 
 export function ModalWindow(props: ModalWindowProps) {
-  const { visible = true, children, onClose } = props;
+  const { visible = true, children, text, onClose } = props;
 
   if (!visible) {
     return null;
@@ -20,6 +21,7 @@ export function ModalWindow(props: ModalWindowProps) {
     <div className={s.window}>
       <Header logo="Window" />
       <div className={s.children}>{children}</div>
+      <div className={s.text}>{text}</div>
       <div className={s.footer}>
         <Button primary size="small" onClick={onClose} label="Закрыть" />
       </div>
