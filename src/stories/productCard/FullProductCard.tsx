@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { BasketButton } from './BasketButton';
 import s from './basketButton.module.sass';
 
-interface FullProductCardProps {
+export interface FullProductCardProps {
   price: number;
   src: string;
   category: string;
@@ -12,9 +12,22 @@ interface FullProductCardProps {
 }
 
 export const FullProductCard = (props: FullProductCardProps) => {
-  const { price, src, category, name, description, count } = props;
+  const { price, src, category, name, description, count: initialCount } = props;
+  const [count, setCount] = useState(initialCount);
 
   const isValidSource = typeof src === 'string' && src.trim() !== '';
+
+  const handleAddToCart = () => {
+    setCount(1);
+  };
+
+  const handleIncrement = () => {
+    setCount((prevCount) => prevCount + 1);
+  };
+
+  const handleDecrement = () => {
+    setCount((prevCount) => (prevCount > 1 ? prevCount - 1 : 0));
+  };
 
   return (
     <div className={s.short}>
@@ -23,7 +36,12 @@ export const FullProductCard = (props: FullProductCardProps) => {
       <div>Название категории: {category}</div>
       <div>Название: {name}</div>
       <div>Описание: {description}</div>
-      <BasketButton count={count} />
+      <BasketButton
+        count={count}
+        onAddToCart={handleAddToCart}
+        onIncrement={handleIncrement}
+        onDecrement={handleDecrement}
+      />
     </div>
   );
 };

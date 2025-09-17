@@ -3,7 +3,7 @@ import type { Meta } from '@storybook/react';
 import { BasketButton } from './BasketButton';
 
 const meta: Meta<typeof BasketButton> = {
-  title: 'Button',
+  title: 'BasketButton',
   component: BasketButton,
 };
 

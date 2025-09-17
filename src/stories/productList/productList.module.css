@@ -1,0 +1,12 @@
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.loader {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+}

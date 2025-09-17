@@ -3,20 +3,22 @@ import s from './basketButton.module.sass';
 import { Button } from '../Button';
 
 interface ButtonProps {
-  onClick?: () => void;
   count: number;
+  onAddToCart: () => void;
+  onIncrement: () => void;
+  onDecrement: () => void;
 }
 
 export function BasketButton(props: ButtonProps) {
-  const { count, onClick } = props;
+  const { count, onAddToCart, onIncrement, onDecrement } = props;
   if (count == 0) {
-    return <Button primary size="small" onClick={onClick} label="В корзину" />;
+    return <Button primary size="small" onClick={onAddToCart} label="В корзину" />;
   }
   return (
     <>
-      <Button size="small" label="-" />
+      <Button size="small" onClick={onDecrement} label="-" />
       <input className={s.input} value={props.count}></input>
-      <Button size="small" label="+" />
+      <Button size="small" onClick={onIncrement} label="+" />
     </>
   );
 }

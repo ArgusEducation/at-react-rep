@@ -1,16 +1,43 @@
+.overlay
+  position: fixed
+  top: 0
+  left: 0
+  right: 0
+  bottom: 0
+  background-color: rgba(0, 0, 0, 0.6)
+  z-index: 999
+
 .window
-  margin: 0 auto
-  background: #EFF6FF
+  position: fixed
+  top: 50%
+  left: 50%
+  transform: translate(-50%, -50%)
+  width: 80vw
+  max-width: 900px
+  height: 85vh
+  background: white
+  border-radius: 8px
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3)
+  z-index: 1000
+  display: flex
+  flex-direction: column
+  overflow: hidden
 
 .children
-  display: flex
-  justify-content: center
-  align-items: center
+  padding: 20px
+  overflow-y: auto
+  flex-grow: 1
 
 .footer
-  margin: 10px
+  padding: 10px 20px
+  border-top: 1px solid #e5e7eb
   display: flex
-  justify-content: right
+  justify-content: flex-end
+  flex-shrink: 0
 
-
-
+.header
+  padding: 16px 20px
+  border-bottom: 1px solid #e5e7eb
+  font-size: 1.25rem
+  font-weight: 600
+  flex-shrink: 0

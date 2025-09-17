@@ -1,5 +1,4 @@
 import type { Meta } from '@storybook/react';
-
 import { ShortProductCard } from './ShortProductCard';
 
 const meta: Meta<typeof ShortProductCard> = {
