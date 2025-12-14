@@ -1,0 +1,85 @@
+.root
+  display: flex
+  flex-direction: column
+  gap: 0.5rem
+
+.label
+  display: flex
+  align-items: center
+  gap: 0.25rem
+  font-size: 0.875rem
+  font-weight: 500
+  color: #4a5568
+
+.title
+  font-weight: 600
+
+.required
+  color: #e53e3e
+  font-weight: bold
+
+.inputWrapper
+  position: relative
+  display: flex
+  align-items: center
+
+.prefix
+  position: absolute
+  left: 1rem
+  display: flex
+  align-items: center
+  justify-content: center
+  color: #a0aec0
+  pointer-events: none
+  z-index: 1
+
+.input
+  width: 100%
+  padding: 0.75rem 1rem 0.75rem 2.75rem
+  border: 2px solid #e2e8f0
+  border-radius: 8px
+  font-size: 1rem
+  background: white
+  transition: all 0.2s ease
+  outline: none
+
+  &:focus
+    border-color: #4299e1
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.15)
+
+  &:disabled
+    background: #f7fafc
+    cursor: not-allowed
+    opacity: 0.7
+
+  &::placeholder
+    color: #a0aec0
+
+.error
+  .input
+    border-color: #fc8181
+
+    &:focus
+      border-color: #fc8181
+      box-shadow: 0 0 0 3px rgba(252, 129, 129, 0.15)
+
+.touched:not(.error)
+  .input
+    border-color: #38b2ac
+
+.disabled
+  opacity: 0.6
+
+.errorMessage
+  color: #e53e3e
+  font-size: 0.75rem
+  margin-top: 0.25rem
+  padding: 0.25rem 0.5rem
+  background: #fff5f5
+  border-radius: 4px
+  border-left: 3px solid #fc8181
+
+.helpText
+  font-size: 0.75rem
+  color: #718096
+  margin-top: 0.25rem
