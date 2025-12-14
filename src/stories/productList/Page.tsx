@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ModalWindow } from '../panda/ModalWindow';
-import { Button } from '../Button';
-import { ProductList } from './ProductList';
+import { Button } from 'src/store/components/Button/Button';
+import { ProductList } from 'src/store/components/ProductList/ProductList';
 
 export const Page = () => {
   const [isModalVisible, setModalVisible] = useState(false);

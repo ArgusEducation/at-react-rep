@@ -1,0 +1,344 @@
+.container
+  max-width: 1200px
+  margin: 0 auto
+  padding: 0 1.5rem
+
+.hero
+  display: grid
+  grid-template-columns: 1fr 1fr
+  gap: 4rem
+  margin: 3rem 0 5rem
+  align-items: center
+
+  @media (max-width: 992px)
+    grid-template-columns: 1fr
+    gap: 2rem
+
+.heroContent
+  .title
+    font-size: 3.5rem
+    font-weight: 800
+    line-height: 1.2
+    margin-bottom: 1.5rem
+    display: flex
+    align-items: center
+    gap: 1rem
+
+    @media (max-width: 768px)
+      font-size: 2.5rem
+      flex-direction: column
+      align-items: flex-start
+
+  .gradientText
+    background: linear-gradient(135deg, #2e7d32, #66bb6a, #a5d6a7)
+    -webkit-background-clip: text
+    -webkit-text-fill-color: transparent
+    background-clip: text
+
+  .wave
+    font-size: 3rem
+    animation: wave 2.5s infinite
+
+@keyframes wave
+  0%, 100%
+    transform: rotate(0deg)
+  25%
+    transform: rotate(15deg)
+  75%
+    transform: rotate(-15deg)
+
+.subtitle
+  font-size: 1.4rem
+  color: #66bb6a
+  margin-bottom: 2.5rem
+  line-height: 1.6
+
+.quickLinks
+  display: flex
+  gap: 1rem
+  flex-wrap: wrap
+
+.quickLink
+  display: flex
+  align-items: center
+  gap: 0.8rem
+  padding: 1rem 1.8rem
+  background: linear-gradient(135deg, #ffffff, #f8fff8)
+  border: 2px solid #c8e6c9
+  border-radius: 15px
+  text-decoration: none
+  color: #2e7d32
+  font-weight: 600
+  font-size: 1.1rem
+  transition: all 0.3s ease
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.1)
+
+  &:hover
+    transform: translateY(-3px)
+    border-color: #66bb6a
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.2)
+    background: white
+
+.quickLinkIcon
+  font-size: 1.5rem
+
+.quickLinkText
+  white-space: nowrap
+
+.heroImage
+  .codeBlock
+    background: #1e1e1e
+    border-radius: 20px
+    overflow: hidden
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3)
+    border: 3px solid #2e7d32
+
+  .code
+    padding: 2rem
+    margin: 0
+    font-family: 'Fira Code', 'Monaco', monospace
+    font-size: 0.95rem
+    line-height: 1.6
+    color: #d4d4d4
+    overflow-x: auto
+
+    &::-webkit-scrollbar
+      height: 8px
+
+    &::-webkit-scrollbar-track
+      background: #2d2d2d
+
+    &::-webkit-scrollbar-thumb
+      background: #2e7d32
+      border-radius: 4px
+
+// Features Section
+.features
+  margin: 6rem 0
+
+.sectionTitle
+  text-align: center
+  margin-bottom: 4rem
+  position: relative
+
+  .sectionTitleText
+    font-size: 2.5rem
+    color: #2e7d32
+    font-weight: 700
+    background: white
+    padding: 0 2rem
+    position: relative
+    z-index: 1
+
+    @media (max-width: 768px)
+      font-size: 2rem
+      padding: 0 1rem
+
+  .titleLine
+    position: absolute
+    top: 50%
+    left: 0
+    right: 0
+    height: 3px
+    background: linear-gradient(90deg, transparent, #c8e6c9, transparent)
+    transform: translateY(-50%)
+
+.featureGrid
+  display: grid
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))
+  gap: 2rem
+
+.featureCard
+  background: white
+  padding: 2rem
+  border-radius: 20px
+  box-shadow: 0 10px 30px rgba(46, 125, 50, 0.1)
+  border: 2px solid #e8f5e8
+  position: relative
+  transition: all 0.3s ease
+  overflow: hidden
+
+  &:hover
+    transform: translateY(-5px)
+    box-shadow: 0 20px 40px rgba(46, 125, 50, 0.15)
+    border-color: var(--feature-color)
+
+    &::before
+      opacity: 1
+
+  &::before
+    content: ''
+    position: absolute
+    top: 0
+    left: 0
+    right: 0
+    height: 4px
+    background: var(--feature-color)
+    opacity: 0.3
+    transition: opacity 0.3s ease
+
+.featureIcon
+  width: 70px
+  height: 70px
+  border-radius: 20px
+  display: flex
+  align-items: center
+  justify-content: center
+  margin-bottom: 1.5rem
+
+.iconEmoji
+  font-size: 2.5rem
+
+.featureTitle
+  font-size: 1.5rem
+  font-weight: 700
+  color: #2e7d32
+  margin-bottom: 0.8rem
+
+.featureDescription
+  color: #66bb6a
+  line-height: 1.6
+  margin-bottom: 1.5rem
+
+.featureNumber
+  position: absolute
+  bottom: 1rem
+  right: 1.5rem
+  font-size: 5rem
+  font-weight: 900
+  color: #f0f9f0
+  line-height: 1
+  user-select: none
+
+// Description Section
+.description
+  margin: 6rem 0
+
+.descriptionCard
+  background: white
+  border-radius: 25px
+  padding: 3rem
+  box-shadow: 0 15px 40px rgba(46, 125, 50, 0.1)
+  border: 3px solid #a5d6a7
+
+  @media (max-width: 768px)
+    padding: 2rem
+
+.descriptionHeader
+  display: flex
+  align-items: center
+  gap: 1.5rem
+  margin-bottom: 2.5rem
+  padding-bottom: 1.5rem
+  border-bottom: 3px solid #e8f5e8
+
+.bookIcon
+  font-size: 3rem
+  background: linear-gradient(135deg, #66bb6a, #2e7d32)
+  -webkit-background-clip: text
+  -webkit-text-fill-color: transparent
+  background-clip: text
+
+.descriptionTitle
+  font-size: 2.2rem
+  color: #2e7d32
+  font-weight: 700
+
+  @media (max-width: 768px)
+    font-size: 1.8rem
+
+.descriptionContent
+  .paragraph
+    margin-bottom: 1.5rem
+    line-height: 1.7
+    color: #444
+    font-size: 1.1rem
+
+    strong
+      color: #2e7d32
+      font-weight: 700
+
+.commands
+  margin-top: 3rem
+  padding-top: 2rem
+  border-top: 3px solid #e8f5e8
+
+.commandsTitle
+  font-size: 1.5rem
+  color: #2e7d32
+  margin-bottom: 1.5rem
+  font-weight: 600
+
+.commandBlock
+  display: flex
+  align-items: center
+  gap: 1rem
+  margin-bottom: 1rem
+  flex-wrap: wrap
+
+.command
+  background: #1e1e1e
+  color: #66bb6a
+  padding: 0.8rem 1.5rem
+  border-radius: 10px
+  font-family: 'Fira Code', monospace
+  font-size: 0.95rem
+  border-left: 4px solid #2e7d32
+
+.commandDesc
+  color: #66bb6a
+  font-size: 1rem
+
+// Footer
+.footer
+  margin-top: 5rem
+  padding-top: 3rem
+  border-top: 3px solid #c8e6c9
+
+.footerContent
+  display: flex
+  flex-direction: column
+  align-items: center
+  gap: 2rem
+  text-align: center
+
+.footerLogo
+  display: flex
+  flex-direction: column
+  align-items: center
+  gap: 0.5rem
+
+.logoText
+  font-size: 2rem
+  font-weight: 800
+  color: #2e7d32
+
+.logoSubtext
+  font-size: 1rem
+  color: #66bb6a
+  font-weight: 500
+
+.footerLinks
+  display: flex
+  gap: 2rem
+  flex-wrap: wrap
+  justify-content: center
+
+.footerLink
+  color: #66bb6a
+  text-decoration: none
+  font-weight: 500
+  padding: 0.5rem 1rem
+  border-radius: 8px
+  transition: all 0.3s ease
+
+  &:hover
+    color: #2e7d32
+    background: #f0f9f0
+
+.footerCopyright
+  color: #a5d6a7
+  font-size: 0.9rem
+  padding-top: 2rem
+  border-top: 2px solid #e8f5e8
+  width: 100%

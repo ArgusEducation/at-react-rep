@@ -1,7 +1,7 @@
 import React from 'react';
 import s from './modalWindow.module.sass';
-import { Header } from './Header';
-import { Button } from '../Button';
+import { Header } from 'src/store/components/Header/Header';
+import { Button } from 'src/store/components/Button/Button';
 import ReactDOM from 'react-dom';
 
 interface ModalWindowProps {
@@ -19,7 +19,7 @@ export function ModalWindow(props: ModalWindowProps) {
 
   return ReactDOM.createPortal(
     <div className={s.window}>
-      <Header logo="Window" />
+      <Header />
       <div className={s.children}>{children}</div>
       <div className={s.footer}>
         <Button primary size="small" onClick={onClose} label="Закрыть" />

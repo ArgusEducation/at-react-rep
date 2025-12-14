@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FullProductCard, FullProductCardProps } from '../productCard/FullProductCard';
+import { FullProductCard, FullProductCardProps } from 'src/store/components/FullProductCard/FullProductCard';
 import { createRandomFullProductCard } from './data';
 import { useIntersectionObserver } from './useIntersectionObserver';
 import styles from './productList.module.css';

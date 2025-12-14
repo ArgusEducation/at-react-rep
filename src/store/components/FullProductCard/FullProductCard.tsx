@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { BasketButton } from './BasketButton';
-import s from './basketButton.module.sass';
+import { BasketButton } from '../BasketButton/BasketButton';
+import s from '../BasketButton/basketButton.module.sass';
 
 export interface FullProductCardProps {
   price: number;

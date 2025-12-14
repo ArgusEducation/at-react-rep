@@ -58,12 +58,26 @@ export const resources = {
           },
         },
         HomeScreen: {
-          title: 'Home',
-          desc: `Welcome to the react course from otus!\n\nThis is a training project of the course. Here you will find materials for lectures, homework, as well as examples of some complex components.\n\nThe project is written in **typescript**, **redux**, **redux-saga** using **webpack**. In it , you can spy on the implementation of the dark/light theme, locale switching, navigation, token exchange between browser tabs.\n\nThe project also has its own server implemented on **graphql**, **apollo**, **express** and using a json file as a database (in real development, do not do this, it's just to save you from installing the database). Interaction with the server is implemented, namely the ability to register a user, log in to an account, but do not forget to start the server locally - use the _start:client_ and _start:server_ commands.\n\nWelcome and good luck in learning!`,
+          title: 'Welcome to React Course',
+          welcome: 'Master modern web development with React ecosystem',
+          features: 'Key Features',
+          description: 'Course Description',
         },
         TeachersScreen: {
           title: 'Teachers',
           desc: "Someday there will be teachers' cards here, but that's not for sure",
+        },
+        ProductsScreen: {
+          title: 'Products',
+          addProduct: 'Add Product',
+          addedToCart: 'Product added to cart',
+        },
+        CartScreen: {
+          title: 'Shopping Cart',
+          total: 'Total',
+          clear: 'Clear Cart',
+          empty: 'Your cart is empty',
+          checkout: 'Checkout',
         },
       },
       forms: {
@@ -269,11 +283,25 @@ export const resources = {
         },
         HomeScreen: {
           title: 'Главная',
-          desc: `Приветствую на курсе по react от otus!\n\nЭто учебный проект курса. Здесь вы найдете материалы к лекциям, домашние задания, а так же примеры некоторых сложных компонентов.\n\nПроект написан на **typescript**, **redux**, **redux-saga** с использованием **webpack**. В нем можно подсмотреть реализацию темной/светлой темы, переключение локали, навигацию, обмен токен между вкладками браузера.\n\nТак же в проекте есть свой сервер, реализованный на **graphql**, **apollo**, **express** и использующий в качестве базы данных json файл (в реальной разработке не делайте так, это только чтобы избавить вас от установки базы данных). Реализовано взаимодействие с сервером, а именно возможность зарегистрировать пользователя, войти в учетную запись, но не забудьте запустить сервер локально - используйте команды _start:client_ и _start:server_.\n\nДобро пожаловать и удачи в обучении!`,
+          welcome: 'Освойте современную веб-разработку с экосистемой React',
+          features: 'Ключевые возможности',
+          description: 'Описание курса',
         },
         TeachersScreen: {
           title: 'Преподаватели',
           desc: 'Когда-нибудь здесь появятся карточки преподавателей, но это не точно',
+        },
+        ProductsScreen: {
+          title: 'Товары',
+          addProduct: 'Добавить товар',
+          addedToCart: 'Товар добавлен в корзину',
+        },
+        CartScreen: {
+          title: 'Корзина',
+          total: 'Итого',
+          clear: 'Очистить корзину',
+          empty: 'Ваша корзина пуста',
+          checkout: 'Оформить заказ',
         },
       },
       forms: {

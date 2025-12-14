@@ -1,12 +1,12 @@
 import React from 'react';
 import s from './basketButton.module.sass';
-import { Button } from '../Button';
+import { Button } from '../Button/Button';
 
 interface ButtonProps {
   count: number;
-  onAddToCart: () => void;
-  onIncrement: () => void;
-  onDecrement: () => void;
+  onAddToCart?: () => void;
+  onIncrement?: () => void;
+  onDecrement?: () => void;
 }
 
 export function BasketButton(props: ButtonProps) {

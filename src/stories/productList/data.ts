@@ -1,4 +1,4 @@
-import { FullProductCardProps } from '../productCard/FullProductCard';
+import { FullProductCardProps } from 'src/store/components/FullProductCard/FullProductCard';
 
 let lastId = 0;
 

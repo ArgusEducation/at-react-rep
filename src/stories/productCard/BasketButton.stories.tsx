@@ -1,6 +1,6 @@
 import type { Meta } from '@storybook/react';
 
-import { BasketButton } from './BasketButton';
+import { BasketButton } from 'src/store/components/BasketButton/BasketButton';
 
 const meta: Meta<typeof BasketButton> = {
   title: 'BasketButton',

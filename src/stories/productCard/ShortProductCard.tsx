@@ -1,6 +1,6 @@
 import React from 'react';
-import { BasketButton } from './BasketButton';
-import s from './basketButton.module.sass';
+import { BasketButton } from 'src/store/components/BasketButton/BasketButton';
+import s from 'src/store/components/BasketButton/basketButton.module.sass';
 
 interface ShortProductCardProps {
   price: number;

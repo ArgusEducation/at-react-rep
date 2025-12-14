@@ -1,6 +1,6 @@
 import type { Meta } from '@storybook/react';
 
-import { FullProductCard } from './FullProductCard';
+import { FullProductCard } from 'src/store/components/FullProductCard/FullProductCard';
 
 const meta: Meta<typeof FullProductCard> = {
   title: 'FullProductCard',
